@@ -23,7 +23,7 @@ test('the file goes out as it is when nothing is blocked, and when the list cann
 });
 
 test('a blocked site and a blocked GitHub account take their games out', async () => {
-  const pond = games.find((g) => g.id === 'koi-pond'), other = games.find((g) => !new URL(g.url).host.endsWith('github.io'));
+  const pond = games.find((g) => g.id === 'koi-pond'), other = games.find((g) => !new URL(g.url).host.endsWith('.github.io'));
   const host = new URL(other.url).host;
   const r = await ask({ domains: [host], github: [new URL(pond.url).host.split('.')[0]] });
   const left = await r.json();

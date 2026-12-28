@@ -2,6 +2,7 @@
 // No GitHub app and no secret here: the login token is checked with a public key, and sessions live in KV
 // under a random id, so signing out really ends them.
 import { placeAnswer } from './ads.js';
+import { catalogAnswer } from './gate.js';
 import { verifyLoginToken } from './login-token.js';
 
 const SESSION = '__Host-games_session';
@@ -66,6 +67,8 @@ export async function handle(req, env, deps = {}) {
     const [user, ad] = await Promise.all([validSid ? env.SESSIONS.get(sid, 'json') : null, placeAnswer(deps)]);
     return json({ user: user ? { login: user.login, id: user.id } : null, ad });
   }
+
+  if (url.pathname === '/catalog.json') return catalogAnswer(req, env, deps);
 
   // The API is two files, described in public/openapi.json. Without /v1/ here the page would come back with 200, and a tool would take it
   // for an API (platform ADR 0022).

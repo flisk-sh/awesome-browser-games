@@ -21,6 +21,10 @@ Open a pull request that adds one entry to [`public/catalog.json`](public/catalo
 | `embed` | `true` to play inside Games. Use `false` if your site blocks framing (`x-frame-options` or CSP `frame-ancestors`); to allow it, add `https://games.flisk.si` to `frame-ancestors`. |
 | `post` | Optional. The `https://x.com/<user>/status/<id>` post where the author shared the game. The page then links it and says the game is the author's, not Flisk's. |
 
+## The ethics gate
+
+A person looks at each game before it is added. A game whose site or GitHub account is blocked later on [the list for all of Flisk](https://github.com/flisk-sh/connectors/blob/main/ethics/rules.json) leaves `/catalog.json`, and so the site, within a few minutes (`src/gate.js`).
+
 ## Report a game
 
 Every game page has a Report this game button. It opens the `report-game` issue form (public: no email). A person reads it and decides; a game is taken off by a pull request that deletes its entry. Privacy: [games.flisk.si/privacy](https://games.flisk.si/privacy).

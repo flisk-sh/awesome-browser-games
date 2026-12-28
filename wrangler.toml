@@ -9,7 +9,7 @@ directory = "public"
 binding = "ASSETS"
 # The addresses of the app are in public/_redirects; every other one answers 404 with public/404.html.
 not_found_handling = "404-page"
-run_worker_first = ["/auth/*", "/api/*", "/v1", "/v1/*"]
+run_worker_first = ["/catalog.json", "/auth/*", "/api/*", "/v1", "/v1/*"]
 
 [[kv_namespaces]]
 binding = "SESSIONS"

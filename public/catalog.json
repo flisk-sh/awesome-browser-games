@@ -1199,5 +1199,70 @@
     "description": "Swap tiles to rebuild a picture as fast as you can. Matching neighbours join and move together. The daily puzzle is free without an account. Replaying other puzzles can cost gems.",
     "added": "2026-12-26",
     "embed": false
+  },
+  {
+    "id": "j2me-chutang",
+    "title": "Chronicles of the Early Tang",
+    "author": "xianliflc",
+    "url": "https://xianliflc.github.io/java_port_games/chutang/play/index.en.html",
+    "thumb": "https://xianliflc.github.io/java_port_games/assets/previews/chutang.jpg",
+    "category": "Explore",
+    "kind": "explore/story",
+    "about": [
+      "history"
+    ],
+    "description": "Unofficial port of an old Chinese Java phone game: a turn-based RPG with time travel to the Tang dynasty. English or Chinese text.",
+    "madeWith": "Claude",
+    "added": "2026-12-28",
+    "embed": false
+  },
+  {
+    "id": "j2me-mojie",
+    "title": "Netherworld Chronicle: The Witch’s Tale",
+    "author": "xianliflc",
+    "url": "https://xianliflc.github.io/java_port_games/mojie/play/index.en.html",
+    "thumb": "https://xianliflc.github.io/java_port_games/assets/previews/mojie.jpg",
+    "category": "Action",
+    "kind": "action/adventure",
+    "about": [
+      "magic",
+      "monsters"
+    ],
+    "description": "Unofficial port of an old Chinese Java phone game: an action RPG against monsters and bosses. English or Chinese text.",
+    "madeWith": "Claude",
+    "added": "2026-12-28",
+    "embed": false
+  },
+  {
+    "id": "j2me-zhanshen",
+    "title": "Hammer of the War God: Darkness Revived",
+    "author": "xianliflc",
+    "url": "https://xianliflc.github.io/java_port_games/zhanshen/play/index.en.html",
+    "thumb": "https://xianliflc.github.io/java_port_games/assets/previews/zhanshen.jpg",
+    "category": "Action",
+    "kind": "action/adventure",
+    "about": [
+      "magic"
+    ],
+    "description": "Unofficial port of an old Chinese Java phone game: an action RPG. Preview of a port in progress, Chinese text only.",
+    "madeWith": "Claude",
+    "added": "2026-12-28",
+    "embed": false
+  },
+  {
+    "id": "j2me-chuanyue",
+    "title": "Heroes of Time and Space: The Time-Traveling Swordswoman",
+    "author": "xianliflc",
+    "url": "https://xianliflc.github.io/java_port_games/chuanyue/play/index.en.html",
+    "thumb": "https://xianliflc.github.io/java_port_games/assets/previews/chuanyue.jpg",
+    "category": "Action",
+    "kind": "action/platformer",
+    "about": [
+      "history"
+    ],
+    "description": "Unofficial port of an old Chinese Java phone game: side-scrolling action. Preview of a port in progress, Chinese text only.",
+    "madeWith": "Claude",
+    "added": "2026-12-28",
+    "embed": false
   }
 ]

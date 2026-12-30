@@ -1222,5 +1222,20 @@
     "description": "Swap tiles to rebuild a picture as fast as you can. Matching neighbours join and move together. The daily puzzle is free without an account. Replaying other puzzles can cost gems.",
     "added": "2026-12-26",
     "embed": false
+  },
+  {
+    "id": "games-like-krillion",
+    "title": "Games Like Krillion",
+    "author": "Robin Tang",
+    "url": "https://gameslikekrillion.me/",
+    "category": "Arcade",
+    "kind": "arcade/collection",
+    "play": [
+      "daily",
+      "friends"
+    ],
+    "description": "A free hub of 30 daily trivia and word-puzzle games built around rare answers: obvious guesses earn almost nothing, while the rarest valid answers score highest. Play PlayDaily Krillion, Uncommon Trivia, Reverse Krillion, STRANDED, Rare Abyss and themed editions, alone or with a friend.",
+    "added": "2026-12-30",
+    "embed": false
   }
 ]

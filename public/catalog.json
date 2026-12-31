@@ -1438,7 +1438,9 @@
     "thumb": "https://settlenothing.com/opengraph-image",
     "category": "Party and quiz",
     "kind": "party/quiz",
-    "play": "daily",
+    "play": [
+      "daily"
+    ],
     "description": "Five matchups a day, the same for everyone. Pick the one you like better in each and see how the crowd split, then get a score for how often you agreed.",
     "added": "2026-12-31",
     "embed": false

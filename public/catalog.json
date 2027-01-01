@@ -1429,5 +1429,18 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "medieval-kingdom-strategy-3d",
+    "title": "Medieval Kingdom Strategy 3D",
+    "author": "Store Play Studio",
+    "url": "https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d",
+    "thumb": "https://img.itch.zone/aW1nLzM1NTk0MzkzLmpwZw==/original/i1ObAa.jpg",
+    "kind": "simulation/building",
+    "category": "Simulation",
+    "description": "Repair a ruined castle, build a walled town around it in 3D and give the orders when raiders attack. Made with AI tools for images, music, sounds, text and code.",
+    "madeWith": "Claude",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

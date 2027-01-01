@@ -1429,5 +1429,20 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "daily-5",
+    "title": "Daily 5",
+    "author": "Rank Everything",
+    "url": "https://settlenothing.com/daily",
+    "thumb": "https://settlenothing.com/opengraph-image",
+    "category": "Party and quiz",
+    "kind": "party/quiz",
+    "play": [
+      "daily"
+    ],
+    "description": "Five matchups a day, the same for everyone. Pick the one you like better in each and see how the crowd split, then get a score for how often you agreed.",
+    "added": "2026-12-31",
+    "embed": false
   }
 ]

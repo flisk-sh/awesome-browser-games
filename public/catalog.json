@@ -1437,9 +1437,9 @@
     "url": "https://exit101.app/",
     "thumb": "https://exit101.app/og/daily.png",
     "category": "Party and quiz",
-    "kind": "trivia/daily-roadtrip",
+    "kind": "party/quiz",
     "play": [
-      "solo",
+      "daily",
       "friends"
     ],
     "description": "Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login.",

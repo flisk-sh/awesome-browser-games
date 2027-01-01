@@ -1429,5 +1429,18 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "ultimate-tic-tac-toe",
+    "title": "Ultimate Tic Tac Toe",
+    "author": "silentkillerop.me",
+    "url": "https://ultimatetictactoe.silentkillerop.me/",
+    "thumb": "https://ultimatetictactoe.silentkillerop.me/og.png",
+    "category": "Strategy",
+    "kind": "strategy/board",
+    "play": ["friends"],
+    "description": "Nine small boards make one big board, and your move decides where your opponent plays next. Win three small boards in a row. Play a friend by link, on one device, or the computer. Free, no account.",
+    "added": "2027-01-01",
+    "embed": true
   }
 ]

@@ -1429,5 +1429,18 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "atom-reaction",
+    "title": "Atom Reaction",
+    "author": "silentkillerop.me",
+    "url": "https://atomreaction.in/",
+    "thumb": "https://atomreaction.in/og-image.png",
+    "category": "Strategy",
+    "kind": "strategy/board",
+    "play": ["friends"],
+    "description": "Place atoms until a cell bursts into its neighbours and sets off a chain reaction that takes over the board. For 2 to 16 players online, or with bots. Free, no account.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

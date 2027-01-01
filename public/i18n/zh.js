@@ -43,7 +43,7 @@ export const text = {
   'Puzzle': '益智', 'Merge': '合成', 'Sliding': '滑块', 'Sorting': '分类', 'Packing': '装箱', 'Find the route': '寻路', 'Words': '文字',
   'Arcade': '街机', 'Timing': '时机', 'Slicing': '切切乐', 'Brick breakers': '打砖块', 'Pinball': '弹珠台', 'Maze chases': '迷宫追逐', 'Many small games': '小游戏合集',
   'Explore': '探索', 'Open worlds': '开放世界', 'Places to walk': '漫步场景', 'Odd vehicles': '奇特载具', 'Under water': '水下', 'Stories': '故事',
-  'Strategy': '策略', 'Tower defence': '塔防', 'Base battles': '基地对战', 'Auto battlers': '自走对战', 'Kitchens': '厨房经营',
+  'Strategy': '策略', 'Tower defence': '塔防', 'Base battles': '基地对战', 'Auto battlers': '自走对战', 'Kitchens': '厨房经营', 'Board games': '棋盘游戏',
   'Simulation': '模拟', 'Building': '建造', 'Nature': '自然', 'Villages': '村庄',
   'Sport': '体育', 'Basketball': '篮球', 'Skateboarding': '滑板', 'Snowboarding': '单板滑雪',
   'Party and quiz': '聚会与问答', 'Guess your friends': '猜朋友', 'Quizzes': '问答',

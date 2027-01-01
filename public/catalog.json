@@ -1429,5 +1429,20 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "splitpush",
+    "title": "Splitpush.io",
+    "author": "Mitchell Catoen",
+    "url": "https://splitpush.io/",
+    "thumb": "https://splitpush.io/press/splitpush-arcade.jpg",
+    "category": "Strategy",
+    "kind": "strategy/base-battle",
+    "play": [
+      "friends"
+    ],
+    "description": "Evolve your shape in a 2v2 arena and decide when to split up to attack towers in both lanes. Bots fill open spots.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

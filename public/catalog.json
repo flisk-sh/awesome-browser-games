@@ -1429,5 +1429,20 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "drink-the-ocean",
+    "title": "Drink the Ocean",
+    "author": "Jay Yang",
+    "url": "https://drinktheocean.io/",
+    "category": "Idle",
+    "kind": "idle/clicker",
+    "about": [
+      "sea",
+      "machines"
+    ],
+    "description": "Sip seawater in the browser, build automated pumps, siphons and desalination fleets, and prestige to drain all of Earth's oceans liter by liter. Free to play with no account needed.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

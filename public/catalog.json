@@ -1429,5 +1429,23 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "amerillion",
+    "title": "Amerillion",
+    "author": "Jay Yang",
+    "url": "https://amerillion.io/",
+    "category": "Party and quiz",
+    "kind": "party/quiz",
+    "about": [
+      "history",
+      "money"
+    ],
+    "play": [
+      "daily"
+    ],
+    "description": "Daily US numerical trivia game: estimate five real American figures across economy, geography, infrastructure and history on a logarithmic scale, plus unlimited practice runs. Free in browser, no account needed.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

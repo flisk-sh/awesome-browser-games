@@ -1429,5 +1429,18 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "dice-chess",
+    "title": "Dice Chess",
+    "author": "silentkillerop.me",
+    "url": "https://dicechess.silentkillerop.me/",
+    "thumb": "https://dicechess.silentkillerop.me/opengraph-image",
+    "category": "Strategy",
+    "kind": "strategy/board",
+    "play": ["daily", "friends"],
+    "description": "Roll three dice, move a piece that one of them names, and capture the enemy king to win. Play Stockfish on three levels or send a link to a friend. Free, no account.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

@@ -6,9 +6,9 @@
     "arcade": { "label": "Arcade", "kinds": { "timing": "Timing", "slicing": "Slicing", "brick-breaker": "Brick breakers", "pinball": "Pinball", "maze": "Maze chases", "collection": "Many small games" } },
     "explore": { "label": "Explore", "kinds": { "open-world": "Open worlds", "walk": "Places to walk", "vehicle": "Odd vehicles", "underwater": "Under water", "story": "Stories" } },
     "strategy": { "label": "Strategy", "kinds": { "tower-defence": "Tower defence", "base-battle": "Base battles", "auto-battler": "Auto battlers", "kitchen": "Kitchens" } },
-    "simulation": { "label": "Simulation", "kinds": { "building": "Building", "nature": "Nature", "village": "Villages" } },
+    "simulation": { "label": "Simulation", "kinds": { "building": "Building", "nature": "Nature", "village": "Villages", "grooming": "Grooming and cleaning" } },
     "sport": { "label": "Sport", "kinds": { "basketball": "Basketball", "skateboarding": "Skateboarding", "snowboarding": "Snowboarding" } },
-    "party": { "label": "Party and quiz", "kinds": { "guess-your-friends": "Guess your friends", "quiz": "Quizzes" } },
+    "party": { "label": "Party and quiz", "kinds": { "guess-your-friends": "Guess your friends", "quiz": "Quizzes", "board": "Board games" } },
     "idle": { "label": "Idle", "kinds": { "clicker": "Clickers", "pet": "Raise a pet" } },
     "cards": { "label": "Cards", "kinds": { "duel": "Card duels" } },
     "other": { "label": "Not a game", "kinds": { "scene": "3D scenes and films", "page": "Pages" } }

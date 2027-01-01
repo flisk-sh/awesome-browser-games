@@ -1372,10 +1372,11 @@
     "id": "arrow-knot",
     "title": "Arrow Knot",
     "author": "Volimbo",
-    "url": "https://volimbo.yowyo.dev/en/arrow-knot/?s=flisk",
-    "thumb": "https://volimbo.yowyo.dev/og/arrow-knot.jpg",
+    "url": "https://volimbo.com/en/arrow-knot/?s=flisk",
+    "thumb": "https://volimbo.com/og/arrow-knot.jpg",
     "category": "Puzzle",
     "kind": "puzzle/sliding",
+    "madeWith": "Claude Opus 5.6",
     "description": "Pull the right thread first and the whole knot comes undone. Every thread is an arrow that slides off the cloth where its tip points, as long as nothing lies in its way. 300 levels, stitched pictures to uncover and no timer. Free, no ads, no account needed.",
     "added": "2026-12-30",
     "embed": true
@@ -1384,10 +1385,11 @@
     "id": "paper-blocks",
     "title": "Paper Blocks",
     "author": "Volimbo",
-    "url": "https://volimbo.yowyo.dev/en/paper-blocks/?s=flisk",
-    "thumb": "https://volimbo.yowyo.dev/og/paper-blocks.jpg",
+    "url": "https://volimbo.com/en/paper-blocks/?s=flisk",
+    "thumb": "https://volimbo.com/og/paper-blocks.jpg",
     "category": "Puzzle",
     "kind": "puzzle/packing",
+    "madeWith": "Claude Opus 5.6",
     "description": "Fill a row or a column with folded paper and the kites on it fly free. 200 levels in ten paper worlds, twenty kites to collect and an endless mode for your best score. No timer and no lives. Free, no ads, no account needed.",
     "added": "2026-12-30",
     "embed": true
@@ -1429,5 +1431,113 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "xo-duel",
+    "title": "XO Duel",
+    "author": "Volimbo",
+    "url": "https://volimbo.com/en/xo/?s=flisk&view=game",
+    "thumb": "/thumbs/xo-duel.jpg",
+    "category": "Party and quiz",
+    "kind": "party/board",
+    "play": [
+      "friends",
+      "daily"
+    ],
+    "madeWith": "Claude Opus 5.6",
+    "description": "Tic tac toe and its bigger sisters, 4 and 5 in a row. Play the computer at three strengths, share one screen, or send your board to a friend and wait for the answer. One puzzle a day: X wins in two moves, find the first one. Free, no ads, no account needed.",
+    "added": "2027-01-01",
+    "embed": true
+  },
+  {
+    "id": "ludo-with-friends",
+    "title": "Ludo with Friends",
+    "author": "Volimbo",
+    "url": "https://volimbo.com/en/ludo/?s=flisk&view=game",
+    "thumb": "/thumbs/ludo-with-friends.jpg",
+    "category": "Party and quiz",
+    "kind": "party/board",
+    "play": [
+      "friends"
+    ],
+    "madeWith": "Claude Opus 5.6",
+    "description": "A short ludo of about five minutes with two tokens each, or the long game with four. Play the computer or send the table to up to three friends; the computer sits in for anyone who leaves. Free, no ads, no account needed.",
+    "added": "2027-01-01",
+    "embed": true
+  },
+  {
+    "id": "five-letters-by-volimbo",
+    "title": "Five Letters",
+    "author": "Volimbo",
+    "url": "https://volimbo.com/en/word/?s=flisk&view=game",
+    "thumb": "/thumbs/five-letters-by-volimbo.jpg",
+    "category": "Puzzle",
+    "kind": "puzzle/word",
+    "play": [
+      "daily",
+      "friends"
+    ],
+    "madeWith": "Claude Opus 5.6",
+    "description": "One word with five letters a day, the same for everyone. You have six tries, and one letter is a gift. There are endless words too, and one word to solve together with friends. In seven languages. Free, no ads, no account needed.",
+    "added": "2027-01-01",
+    "embed": true
+  },
+  {
+    "id": "the-back-of-your-head",
+    "title": "The Back of Your Head",
+    "author": "Volimbo",
+    "url": "https://volimbo.com/en/barber/?s=flisk&view=game",
+    "thumb": "/thumbs/the-back-of-your-head.jpg",
+    "category": "Simulation",
+    "kind": "simulation/grooming",
+    "madeWith": "Claude Opus 5.6",
+    "description": "You are the barber. Pull the clippers through a wild mop of hair until it is all short, and find what the last barber shaved into it. Then shave a picture into the back of a friend's head and send it. About a minute, with sound. Free, no ads, no account needed.",
+    "added": "2027-01-01",
+    "embed": true
+  },
+  {
+    "id": "now-i-have-two-cats",
+    "title": "Now I Have Two Cats",
+    "author": "Volimbo",
+    "url": "https://volimbo.com/en/cat/?s=flisk&view=game",
+    "thumb": "/thumbs/now-i-have-two-cats.jpg",
+    "category": "Simulation",
+    "kind": "simulation/grooming",
+    "about": [
+      "animals"
+    ],
+    "madeWith": "Claude Opus 5.6",
+    "description": "Brush a very fluffy cat until its loose fur is off. The fur lands in a heap beside it, the heap keeps growing, and in the end it has ears. Draw a face on your second cat and send it to a friend. About a minute, with sound. Free, no ads, no account needed.",
+    "added": "2027-01-01",
+    "embed": true
+  },
+  {
+    "id": "filthy-floor",
+    "title": "Filthy Floor",
+    "author": "Volimbo",
+    "url": "https://volimbo.com/en/floor/?s=flisk&view=game",
+    "thumb": "/thumbs/filthy-floor.jpg",
+    "category": "Simulation",
+    "kind": "simulation/grooming",
+    "about": [
+      "city"
+    ],
+    "madeWith": "Claude Opus 5.6",
+    "description": "Years of mud, moss and leaves, and a patterned floor underneath: from Fes, Lisbon, Venice, Barcelona, New York or Paris. Wash it free with a pressure washer, stripe by stripe, then wash a message into new dirt and send it. Free, no ads, no account needed.",
+    "added": "2027-01-01",
+    "embed": true
+  },
+  {
+    "id": "one-little-push",
+    "title": "One Little Push",
+    "author": "Volimbo",
+    "url": "https://volimbo.com/en/push/?s=flisk&view=game",
+    "thumb": "/thumbs/one-little-push.jpg",
+    "category": "Simulation",
+    "kind": "simulation/building",
+    "madeWith": "Claude Opus 5.6",
+    "description": "Push the first of two hundred dominoes and watch their coloured backs turn into a picture. Then draw a line of your own: dominoes stand up behind your finger, and a friend gets the first push. Free, no ads, no account needed.",
+    "added": "2027-01-01",
+    "embed": true
   }
 ]

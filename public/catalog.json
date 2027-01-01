@@ -1429,5 +1429,21 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "exit-101",
+    "title": "EXIT 101",
+    "author": "Kader Mula",
+    "url": "https://exit101.app/",
+    "thumb": "https://exit101.app/og/daily.png",
+    "category": "Party and quiz",
+    "kind": "party/quiz",
+    "play": [
+      "daily",
+      "friends"
+    ],
+    "description": "Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

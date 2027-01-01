@@ -1429,5 +1429,20 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "flux-automata",
+    "title": "Flux Automata",
+    "author": "TalesOfTheRingedCity",
+    "url": "https://fyat-lux-production.up.railway.app/?utm_source=flisk",
+    "thumb": "/thumbs/flux-automata.jpg",
+    "category": "Cards",
+    "kind": "cards/duel",
+    "play": [
+      "friends"
+    ],
+    "description": "Play land cards to build a shared map, flank enemy units and capture their Shard. The defender picks where to fight in this tactical card duel against the computer or a friend online.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

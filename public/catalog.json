@@ -1429,5 +1429,18 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "trap-ludo",
+    "title": "Trap Ludo",
+    "author": "silentkillerop.me",
+    "url": "https://ludo.silentkillerop.me/",
+    "thumb": "https://ludo.silentkillerop.me/og.jpg",
+    "category": "Strategy",
+    "kind": "strategy/board",
+    "play": ["daily", "friends"],
+    "description": "Ludo with snakes and ladders on the board and one hidden trap per player that nobody sees until somebody steps on it. Play friends by link, share one phone, or play bots. Free, no account.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

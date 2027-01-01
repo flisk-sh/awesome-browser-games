@@ -1429,5 +1429,16 @@
     "description": "Paste a public GitHub repository and walk around a pixel-art map of its main files, with districts, guardians and paths showing links between files. Free in browser, no account needed.",
     "added": "2026-12-31",
     "embed": false
+  },
+  {
+    "id": "snakerank",
+    "title": "SnakeRank",
+    "author": "Air Hali",
+    "url": "https://snakerank.app/",
+    "category": "Arcade",
+    "kind": "arcade/snake",
+    "description": "A browser Snake game: pick an indie app, play a free round, and sign in only if you want that score on the app leaderboard.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

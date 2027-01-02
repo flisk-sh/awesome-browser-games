@@ -19,7 +19,7 @@ Found a game you like? Star the list so you can find it again, and so more autho
 - [Strategy](#strategy) (4)
 - [Simulation](#simulation) (5)
 - [Sport](#sport) (4)
-- [Party and quiz](#party-and-quiz) (5)
+- [Party and quiz](#party-and-quiz) (6)
 - [Idle](#idle) (3)
 - [Cards](#cards) (1)
 - [Not a game](#not-a-game) (4)
@@ -129,6 +129,7 @@ Found a game you like? Star the list so you can find it again, and so more autho
 
 - [HiddenO](https://games.flisk.si/play/hiddeno) - Would you play a rematch after losing by one point? Pick O (yes) or X (no), then guess how many friends picked O, including yourself. Create a room and invite 2–11 friends. Free basic play in English or Korean, with no account. Thumbnail shows bot practice. By Foreducator. (With friends)
 - [ImposterWord](https://games.flisk.si/play/imposterword) - Free imposter word party game for 3 to 16 players in English, Spanish, Portuguese, Japanese, and Simplified Chinese across 10 themed packs. Play Pass \& Play on one phone, Solo vs AI Bots, or real-time 5-character QR rooms with zero login or download. By ImposterWord. (With friends)
+- [EXIT 101](https://games.flisk.si/play/exit-101) - Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login. By Kader Mula. (A new one every day, With friends)
 - [Ton Vrai Prix](https://games.flisk.si/play/ton-vrai-prix) - A free humorous quiz: answer funny questions about your habits and choices, and the game calculates your true price in euros. In English, French and Danish. By Daniel.
 - [Twin Beacons](https://games.flisk.si/play/twin-beacons) - One beacon flashes every four minutes, the other every six. When will they flash together again? Watch the lights, then try three rounds in English or Indonesian. By Lz020316.
 - [Wherele](https://games.flisk.si/play/wherele) - Free, ad-free, zero-login daily audio-geography puzzle: take a 5-stop World Tour across 100+ world languages \& regional accents (with 10 UI languages), listen to spoken voices, and pinpoint speaker origins on the world map. By John Goo. (A new one every day)

@@ -5,7 +5,7 @@
     "puzzle": { "label": "Puzzle", "kinds": { "logic": "Logic", "merge": "Merge", "sliding": "Sliding", "sorting": "Sorting", "packing": "Packing", "route": "Find the route", "word": "Words" } },
     "arcade": { "label": "Arcade", "kinds": { "timing": "Timing", "slicing": "Slicing", "brick-breaker": "Brick breakers", "pinball": "Pinball", "maze": "Maze chases", "collection": "Many small games" } },
     "explore": { "label": "Explore", "kinds": { "open-world": "Open worlds", "walk": "Places to walk", "vehicle": "Odd vehicles", "underwater": "Under water", "story": "Stories" } },
-    "strategy": { "label": "Strategy", "kinds": { "tower-defence": "Tower defence", "base-battle": "Base battles", "auto-battler": "Auto battlers", "kitchen": "Kitchens" } },
+    "strategy": { "label": "Strategy", "kinds": { "tower-defence": "Tower defence", "base-battle": "Base battles", "auto-battler": "Auto battlers", "kitchen": "Kitchens", "board": "Board games" } },
     "simulation": { "label": "Simulation", "kinds": { "building": "Building", "nature": "Nature", "village": "Villages" } },
     "sport": { "label": "Sport", "kinds": { "basketball": "Basketball", "skateboarding": "Skateboarding", "snowboarding": "Snowboarding" } },
     "party": { "label": "Party and quiz", "kinds": { "guess-your-friends": "Guess your friends", "quiz": "Quizzes" } },

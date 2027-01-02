@@ -1445,5 +1445,20 @@
     "description": "Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login.",
     "added": "2027-01-01",
     "embed": false
+  },
+  {
+    "id": "run-rabby",
+    "title": "Run, Rabby!",
+    "author": "Baby Rabby",
+    "url": "https://babyrabby.shop/en/hra/",
+    "thumb": "https://babyrabby.shop/assets/hra/og.jpg",
+    "category": "Action",
+    "kind": "action/platformer",
+    "about": [
+      "animals"
+    ],
+    "description": "Help a plush bunny run across a nursery: jump over toys, dive under pillows, and collect carrots and letter blocks. Free, no account, for children and parents.",
+    "added": "2027-01-02",
+    "embed": false
   }
 ]

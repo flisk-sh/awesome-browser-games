@@ -43,7 +43,7 @@ export const text = {
   'Puzzle': 'Réflexion', 'Merge': 'Fusion', 'Sliding': 'Glissement', 'Sorting': 'Tri', 'Packing': 'Rangement', 'Find the route': 'Trouver le chemin', 'Words': 'Mots',
   'Arcade': 'Arcade', 'Timing': 'Réflexes', 'Slicing': 'Découpe', 'Brick breakers': 'Casse-briques', 'Pinball': 'Flipper', 'Maze chases': 'Labyrinthes', 'Many small games': 'Mini-jeux',
   'Explore': 'Exploration', 'Open worlds': 'Mondes ouverts', 'Places to walk': 'Promenades', 'Odd vehicles': 'Véhicules insolites', 'Under water': 'Sous l’eau', 'Stories': 'Histoires',
-  'Strategy': 'Stratégie', 'Tower defence': 'Tower defense', 'Base battles': 'Batailles de bases', 'Auto battlers': 'Combats automatiques', 'Kitchens': 'Cuisine',
+  'Strategy': 'Stratégie', 'Tower defence': 'Tower defense', 'Base battles': 'Batailles de bases', 'Auto battlers': 'Combats automatiques', 'Kitchens': 'Cuisine', 'Board games': 'Jeux de plateau',
   'Simulation': 'Simulation', 'Building': 'Construction', 'Nature': 'Nature', 'Villages': 'Villages',
   'Sport': 'Sport', 'Basketball': 'Basket-ball', 'Skateboarding': 'Skateboard', 'Snowboarding': 'Snowboard',
   'Party and quiz': 'Soirée et quiz', 'Guess your friends': 'Devinez vos amis', 'Quizzes': 'Quiz',

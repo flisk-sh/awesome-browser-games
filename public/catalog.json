@@ -1445,5 +1445,18 @@
     "description": "Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login.",
     "added": "2027-01-01",
     "embed": false
+  },
+  {
+    "id": "trap-ludo",
+    "title": "Trap Ludo",
+    "author": "silentkillerop.me",
+    "url": "https://trapludo.in/",
+    "thumb": "https://trapludo.in/og.jpg",
+    "category": "Strategy",
+    "kind": "strategy/board",
+    "play": ["daily", "friends"],
+    "description": "Ludo with snakes and ladders on the board and one hidden trap per player that nobody sees until somebody steps on it. Play friends by link, share one phone, or play bots. Free, no account.",
+    "added": "2027-01-01",
+    "embed": false
   }
 ]

@@ -1445,5 +1445,23 @@
     "description": "Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login.",
     "added": "2027-01-01",
     "embed": false
+  },
+  {
+    "id": "pikugo-morning",
+    "title": "PikuGo Morning",
+    "author": "PikuGo",
+    "url": "https://pikugo.com/",
+    "thumb": "https://pikugo.com/og-morning.jpg",
+    "category": "Party and quiz",
+    "kind": "party/quiz",
+    "about": [
+      "history"
+    ],
+    "play": [
+      "daily"
+    ],
+    "description": "Three linked daily history and data puzzles resetting at 00:00 UTC: date archival photographs in ChronoFrame, place milestones on a timeline in FactShift, and duel live World Bank country stats in StatLadder. Free in browser with no account required.",
+    "added": "2027-01-02",
+    "embed": false
   }
 ]

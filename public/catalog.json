@@ -1445,5 +1445,18 @@
     "description": "Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login.",
     "added": "2027-01-01",
     "embed": false
+  },
+  {
+    "id": "ultimate-tic-tac-toe",
+    "title": "Ultimate Tic Tac Toe",
+    "author": "silentkillerop.me",
+    "url": "https://ultimatetictactoe.silentkillerop.me/",
+    "thumb": "https://ultimatetictactoe.silentkillerop.me/og.png",
+    "category": "Strategy",
+    "kind": "strategy/board",
+    "play": ["friends"],
+    "description": "Nine small boards make one big board, and your move decides where your opponent plays next. Win three small boards in a row. Play a friend by link, on one device, or the computer. Free, no account.",
+    "added": "2027-01-01",
+    "embed": true
   }
 ]

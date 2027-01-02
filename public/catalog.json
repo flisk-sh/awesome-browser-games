@@ -1445,5 +1445,24 @@
     "description": "Free 2-minute daily San Francisco Bay Area road-trip trivia game. Answer 7 timed local prompts to drive an illustrated highway map, score double contrarian miles for rare picks, and race friends or live Rush Hour heats with no login.",
     "added": "2027-01-01",
     "embed": false
+  },
+  {
+    "id": "chop-the-fish",
+    "title": "Chop the Fish",
+    "author": "River",
+    "url": "https://chopthefish.com/",
+    "category": "Arcade",
+    "kind": "arcade/slicing",
+    "about": [
+      "food",
+      "sea"
+    ],
+    "play": [
+      "daily",
+      "friends"
+    ],
+    "description": "Slice six taunting seafood rivals that dodge your cleaver, flip roles to dodge blades as the fish, or send a friend your exact knife-swing replay pattern. Includes a daily UTC board with no sign-up.",
+    "added": "2027-01-02",
+    "embed": true
   }
 ]
